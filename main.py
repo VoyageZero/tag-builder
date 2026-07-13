@@ -5,7 +5,7 @@ from pathlib import Path
 def parse_tags(fp: str) -> list[list[str]]:
     file = Path(fp)
     if not file.is_file():
-        raise ValueError("Object is not a file.")
+        raise ValueError("Object passed is not a file.")
     
     tags = [] 
     with open(file, "r") as f:
